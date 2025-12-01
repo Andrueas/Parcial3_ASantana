@@ -1,0 +1,63 @@
+:root {
+    --utp-blue-dark: #003366; 
+    --utp-blue-light: #005691;
+    --utp-gold: #c6922d;
+    --utp-gray: #f8f9fa;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--utp-gray);
+    padding-top: 5rem;
+}
+.container {
+    background-color: #ffffff;
+    border-radius: 8px; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Sombra ligera para destacar */
+    padding: 30px;
+    margin-top: 30px !important;
+    margin-bottom: 30px;
+    max-width: 800px;
+}
+
+.navbar-custom {
+    background-color: var(--utp-blue-dark);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+    color: #ffffff; 
+}
+
+.navbar-custom .nav-link:hover {
+    color: var(--utp-gold); 
+}
+
+h1 {
+    color: var(--utp-blue-dark);
+    border-bottom: 2px solid var(--utp-gold);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+#resultado1,
+#resultado2,
+#resultado3 {
+    padding: 15px;
+    margin-top: 20px;
+    border: 1px dashed var(--utp-blue-light);
+    border-radius: 6px;
+    background-color: #e9f7ff; 
+}
+
+.table {
+    margin-top: 15px;
+
+    font-size: 0.9rem; 
+}
+
+.table td[style*="background-color: #d1ecf1;"] {
+    border: 2px solid var(--utp-gold);
+    transition: all 0.2s;
+}
